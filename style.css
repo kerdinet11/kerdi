@@ -1,0 +1,101 @@
+/* اتجاه عربي */
+body {
+    direction: rtl;
+    background: #000;
+    color: #fff;
+    font-family: "Tahoma", sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* مركز المحتوى */
+.container {
+    width: 90%;
+    max-width: 800px;
+    margin: 50px auto;
+    text-align: right;
+}
+
+/* العنوان */
+h1 {
+    color: #ff0000;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+/* النص */
+p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/* قائمة التنقل */
+nav {
+    background: #111;
+    padding: 15px;
+    text-align: right;
+ /* اتجاه عربي */
+body {
+    direction: rtl;
+    background: #000;
+    color: #fff;
+    font-family: "Tahoma", sans-serif;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden; /* يمنع الموقع يطلع برا الشاشة */
+}
+
+/* إصلاح مشكلة انزياح الموقع */
+* {
+    box-sizing: border-box;
+}
+
+/* تنسيق الصفحة */
+.container {
+    width: 100%;
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+    text-align: right;
+}
+
+/* قائمة التنقل */
+nav {
+    width: 100%;
+    background: #111;
+    padding: 15px 20px;
+    border-bottom: 3px solid #ff0000;
+    position: sticky;
+    top: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 18px;
+}
+
+nav a:hover {
+    color: #ff0000;
+}
+
+/* العناوين */
+h1, h2 {
+    color: #ff0000;
+}
+
+/* الصناديق */
+.box {
+    width: 100%;
+    background: #111;
+    padding: 20px;
+    margin: 20px 0;
+    border-right: 5px solid #ff0000;
+    border-radius: 6px;
+}
+
+/* إصلاح أي عنصر يطلع لليمين */
+section, div, p {
+    max-width: 100%;
+}

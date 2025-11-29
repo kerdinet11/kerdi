@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>تواصل معنا — Kerdi.net</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar small"><div class="brand"><div class="logo-mark">K</div><div class="logo-text">Kerdi<span class="dot">.net</span></div></div></header>
+
+<main class="container">
+  <h1>تواصل معنا</h1>
+
+  <div class="box">
+    <label>الاسم</label><input id="contactName" class="input">
+    <label>البريد الإلكتروني</label><input id="contactEmail" class="input" type="email">
+    <label>الرسالة</label><textarea id="contactMsg" class="input" rows="5"></textarea>
+    <button class="btn" onclick="sendContact()">إرسال</button>
+  </div>
+
+</main>
+
+<footer class="footer">
+  <div>© <span id="yearContact"></span> Kerdi.net</div>
+  <a class="whats" href="https://wa.me/0000000000" target="_blank">اتصل عبر واتس</a>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
